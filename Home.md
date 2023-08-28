@@ -1,1 +1,1 @@
-Welcome to the CodeAlpha_project_Netflixhomepageclone wiki!
+Welcome to the Netflixhomepageclone wiki!
